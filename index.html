@@ -1,19 +1,94 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#020817" />
-    <meta
-      name="description"
-      content="Portfolio of Pham Nguyen Phu Trong, an IT student"
-    />
-    <title>Trong.dev | IT Portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" crossorigin src="./assets/index-vzyyr0mZ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CHrPqNGU.css">
-  </body>
-</html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f3">
+  <meta name="description" content="Portfolio của Phạm Nguyễn Phú Trọng, sinh viên Công nghệ thông tin. Khám phá các dự án web, mobile và AI ứng dụng.">
+  <link rel="canonical" href="https://phutrong.me/">
+  <link rel="stylesheet" href="./src/index.css">
+  <title>Phú Trọng | IT Portfolio</title>
+</head>
+<body id="top">
+  <a class="skip" href="#noi-dung">Đến nội dung chính</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top"><span aria-hidden="true">&lt;/&gt;</span> phutrong.me</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#du-an">Dự án</a>
+        <a href="#ky-nang">Kỹ năng</a>
+      </nav>
+      <a class="button outline" href="#lien-he">Liên hệ</a>
+    </div>
+  </header>
+  <main id="noi-dung">
+    <section class="wrap hero" id="gioi-thieu">
+      <div>
+        <p class="eyebrow">IT Portfolio · Sinh viên CNTT</p>
+        <h1>Phạm Nguyễn<br><em>Phú Trọng.</em></h1>
+        <p class="intro">Mình phát triển các ứng dụng web và mobile, từ công cụ theo dõi chi tiêu đến nền tảng luyện phỏng vấn với AI.</p>
+        <div class="actions">
+          <a class="button" href="#du-an">Xem dự án</a>
+          <a class="button outline" href="https://github.com/phutrong0912">GitHub</a>
+        </div>
+      </div>
+      <figure><img src="./assets/workspace.jpg" alt="Laptop hiển thị mã nguồn trên bàn làm việc" width="1250" fetchpriority="high"></figure>
+    </section>
+    <section class="work" id="du-an">
+      <div class="wrap">
+        <h2>Dự án nổi bật</h2>
+        <p class="section-intro">Các dự án về AI ứng dụng, phát triển mobile và xử lý dữ liệu trên thiết bị.</p>
+        <div class="projects">
+          <article>
+            <div class="art mentor" aria-hidden="true"><div class="mock"><b>EduMentor AI</b><div class="video"><i></i><i></i></div></div></div>
+            <div class="card">
+              <p class="category">Web · AI ứng dụng</p>
+              <h3>EduMentor AI</h3>
+              <p>Luyện phỏng vấn và thuyết trình qua webcam, nhận phản hồi về ánh mắt, giọng nói và nội dung trả lời.</p>
+              <ul class="tags" aria-label="Công nghệ"><li>Next.js</li><li>FastAPI</li><li>MediaPipe</li></ul>
+              <a class="source" href="https://github.com/phutrong0912/EduMentor" aria-label="Mã nguồn EduMentor AI trên GitHub">Xem mã nguồn</a>
+            </div>
+          </article>
+          <article>
+            <div class="art expense" aria-hidden="true"><div class="mock"><b>OCR Expense Tracker</b><div class="scan"><i></i><i></i><i></i></div></div></div>
+            <div class="card">
+              <p class="category">Mobile · OCR</p>
+              <h3>OCR Expense Tracker</h3>
+              <p>Quét hóa đơn ngay trên thiết bị, tách dữ liệu chi tiêu và lưu cục bộ để xem lại khi không có mạng.</p>
+              <ul class="tags" aria-label="Công nghệ"><li>Flutter</li><li>ML Kit</li><li>SQLite</li></ul>
+              <a class="source" href="https://github.com/phutrong0912/OCR-Expense-Tracker" aria-label="Mã nguồn OCR Expense Tracker trên GitHub">Xem mã nguồn</a>
+            </div>
+          </article>
+          <article>
+            <div class="art booking" aria-hidden="true"><div class="mock"><b>VKU Room Booking</b><div class="week"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+            <div class="card">
+              <p class="category">Mobile · Ứng dụng sinh viên</p>
+              <h3>VKU Room Booking</h3>
+              <p>Tìm và đặt phòng học nhóm hoặc phòng lab theo tòa nhà, sức chứa và tiện ích tại VKU.</p>
+              <ul class="tags" aria-label="Công nghệ"><li>React Native</li><li>TypeScript</li></ul>
+              <a class="source" href="https://github.com/phutrong0912/VKU_RoomBookingApp" aria-label="Mã nguồn VKU Room Booking trên GitHub">Xem mã nguồn</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap skills" id="ky-nang">
+      <h2>Kỹ năng</h2>
+      <dl>
+        <div><dt>Web</dt><dd>TypeScript, React, Next.js</dd></div>
+        <div><dt>Mobile</dt><dd>Flutter, Dart, React Native</dd></div>
+        <div><dt>Backend &amp; dữ liệu</dt><dd>Python, FastAPI, SQLite</dd></div>
+        <div><dt>Công cụ</dt><dd>Git, GitHub, Docker</dd></div>
+      </dl>
+    </section>
+    <section class="wrap" id="lien-he">
+      <div class="contact">
+        <div><h2>Cùng trao đổi</h2><p>Mình quan tâm đến cơ hội thực tập và các dự án phần mềm có thể cùng phát triển.</p></div>
+        <a class="button" href="mailto:phutrong2937@gmail.com">Gửi email</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© 2026 Phạm Nguyễn Phú Trọng</span><a href="#top">Về đầu trang</a></footer>
+</body>
 </html>
